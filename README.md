@@ -1,3 +1,3 @@
-Beyond Trial-and-Error: Learning to Compose Reusable Capabilities for Cross-domain Agentic Workflow Design
+Learning to Compose for Cross-domain Agentic Workflow Generation
 
 KDD 2026 Submission Number: 129
